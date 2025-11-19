@@ -16,6 +16,13 @@ sudo apt-get install git build-essential python3 cmake tmux libtool automake aut
 brew install llvm
 ```
 
+Build aflplusplus
+
+```sh
+cd tool/AFLplusplus
+bash build_aflpp.sh
+```
+
 ### 2. Run Simple Tests
 
 ```sh
